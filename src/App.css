@@ -8,6 +8,13 @@ body {
   background-color: #a44730;
   color: white;
 }
+
+.blueBtn {
+  border: none;
+  background-color: #3A65F2;
+  color: white;
+}
+
 .brownBtn:hover {
   border: 1px solid #a44730;
   background-color: transparent;
@@ -222,3 +229,14 @@ body {
     }
   }
 }
+
+
+.custom-progress .progress-bar {
+  background-color: #9b3e2f !important; /* brownish red */
+}
+
+
+
+
+
+
