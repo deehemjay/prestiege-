@@ -3,7 +3,7 @@ import { Col, Container, Row } from "react-bootstrap";
 import img from "../../images/star.png";
 
 const AboutSecFour = () => {
-  const [triggerCount, setTriggerCount] = useState(0); // used to restart counters
+  const [triggerCount, setTriggerCount] = useState(200); // used to restart counters
   const sectionRef = useRef(null);
 
   // Observe when the section is in view
